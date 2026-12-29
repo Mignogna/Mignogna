@@ -1,13 +1,26 @@
-
-
 # Helena Mignogna
-## Frontend Developer
-<img align="right" height="280" src="https://github.com/user-attachments/assets/c5e71134-6237-4adb-a784-886f9e1af4c3" alt="Girls working">
+### Frontend Developer & Product Designer (UX/UI)
 
-👋 Hello World!Sou uma profissional em busca de transação de carreira, estudando linguagem de programação há mais de dois anos. Tenho feito cursos online e assistido a vários tutoriais no YouTube que enriqueceram meu conhecimento.<br> <br>
-👋<i>Hello World! I am a professional seeking a career transition and have been studying programming languages for over two years. I have taken online courses and watched various tutorials on YouTube that have enriched my knowledge.</i>
+Interfaces responsivas, acessíveis e centradas no usuário — unindo código front-end (HTML5, CSS3, JavaScript, React, Tailwind/Bootstrap), prototipação no Figma e 20 anos de vivência internacional em hospitalidade e atendimento de alto padrão.
 
-### 🔗 [**Portfolio Link**](https://mignogna.github.io/helena-portfolio/)
+Responsive, accessible, user-centered interfaces — combining front-end engineering (HTML5, CSS3, JavaScript, React, Tailwind/Bootstrap), Figma prototyping, and 20 years of international hospitality and high-touch client experience.
+
+- **Focus:** Web apps, design systems, WCAG accessibility, bilingual UX (PT/EN/IT/ES)
+- **Credentials:** Google UX Design Certificate · AWS Certified Cloud Practitioner
+  
+### 🔗 [**Portfolio Link**](https://mignogna.github.io/helena-portfolio/)   
+### 🔗 [**LinkedIn Link**](https://www.linkedin.com/in/helenamignogna/)
+
+## Featured Projects
+
+| Project | Stack & Highlights | Links |
+| :--- | :--- | :--- |
+| **Marguerite Sacs** | French artisanal handbag e-commerce SPA with interactive zoom, filters, favorites, `localStorage` cart, and Open Graph metadata. | [Live](https://mignogna.github.io/marguerite_sacs/) · [Repo](https://github.com/Mignogna/marguerite_sacs) |
+| **Mig Ristorante** | Responsive Italian restaurant website designed in Figma and built with HTML5, CSS3, and Vanilla JS (Intersection Observer & dynamic testimonials). | [Live](https://mignogna.github.io/Mig_ItalianRestaurant/) · [Repo](https://github.com/Mignogna/Mig_ItalianRestaurant) |
+| **investment_calculator** | Node.js, Vite, and Tailwind CSS calculator for assessing investment returns. | [Repo](https://github.com/Mignogna/investment_calculator) |
+| **ecommerceNatura** | Front-end e-commerce showcase built with focus on CSS layout and styling. | [Repo](https://github.com/Mignogna/ecommerceNatura) |
+| **Marias de Pano** | Figma prototype for a handmade cloth dolls catalog with hover-reveal cards and pagination. | [Repo / Case](https://github.com/Mignogna/) |
+| **Mig Bakery** | Responsive bakery landing page built with HTML5, CSS3, and Bootstrap 5.3.3. | [Repo / Case](https://github.com/Mignogna/) |
 
 ### 🧰 Languages and Tools
 <div align="left" >
