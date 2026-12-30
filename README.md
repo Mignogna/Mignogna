@@ -15,13 +15,14 @@ Responsive, accessible, user-centered interfaces — combining front-end enginee
 
 | Project | Stack & Highlights | Links |
 | :--- | :--- | :--- |
-| **Marguerite Sacs** | French artisanal handbag e-commerce SPA with interactive zoom, filters, favorites, `localStorage` cart, and Open Graph metadata. | [Live](https://mignogna.github.io/marguerite_sacs/) · [Repo](https://github.com/Mignogna/marguerite_sacs) |
-| **Mig Ristorante** | Responsive Italian restaurant website designed in Figma and built with HTML5, CSS3, and Vanilla JS (Intersection Observer & dynamic testimonials). | [Live](https://mignogna.github.io/Mig_ItalianRestaurant/) · [Repo](https://github.com/Mignogna/Mig_ItalianRestaurant) |
+| **Marguerite Sacs** | French artisanal handbag e-commerce SPA with interactive zoom, filters, favorites, `localStorage` cart, and Open Graph metadata. | [Figma](https://www.figma.com/design/3TpJw2u65X8jgvRTVvx3Bw/Marguerite-Sacs?t=g4VvI8IE5pM3tYQf-1) · [Repo](https://github.com/Mignogna/marguerite_sacs)  · [Live](https://mignogna.github.io/marguerite_sacs/) |
+| **Mig Ristorante** | Responsive Italian restaurant website designed in Figma and built with HTML5, CSS3, and Vanilla JS (Intersection Observer & dynamic testimonials). | [Figma](https://www.figma.com/design/4Qm4rzlVh6KyByc5xt8fh0/Mig-Ristorante?t=g4VvI8IE5pM3tYQf-1) · [Repo](https://github.com/Mignogna/Mig_ItalianRestaurant) · [Live](https://mignogna.github.io/Mig_ItalianRestaurant/)  |
 | **Educador Financeiro AI** | Financial education solution powered by AI and structured prompt engineering to deliver personalized guidance and interactive learning. | [Repo](https://github.com/Mignogna/Desafio_DIO-Planej.ai) |
 | **investment_calculator** | Node.js, Vite, and Tailwind CSS calculator for assessing investment returns. | [Repo](https://github.com/Mignogna/investment_calculator) |
-| **ecommerceNatura** | Front-end e-commerce showcase built with focus on CSS layout and styling. | [Repo](https://github.com/Mignogna/ecommerceNatura) |
-| **Marias de Pano** | Figma prototype for a handmade cloth dolls catalog with hover-reveal cards and pagination. | [Repo / Case](https://github.com/Mignogna/) |
-| **Mig Bakery** | Responsive bakery landing page built with HTML5, CSS3, and Bootstrap 5.3.3. | [Repo / Case](https://github.com/Mignogna/) |
+| **Asics E-commerce** | Front-end e-commerce built with React, component-based UI, and interactive product flows. | [Repo](https://github.com/Mignogna/tennisecommerce) |
+| **Natura E-commerce** | Front-end e-commerce showcase combining CSS layout and styling with JavaScript interactivity. | [Repo](https://github.com/Mignogna/ecommerceNatura) |
+| **Marias de Pano** | Figma prototype for a handmade cloth dolls catalog with hover-reveal cards and pagination. | [Figma](https://www.figma.com/design/fC8nsUrnmwr5GX7N9TYFBS/Marias-de-Pano?node-id=0-1&t=g4VvI8IE5pM3tYQf-1) |
+
 
 ### 🧰 Languages and Tools
 <div align="left" >
