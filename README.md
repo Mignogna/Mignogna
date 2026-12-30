@@ -17,6 +17,7 @@ Responsive, accessible, user-centered interfaces — combining front-end enginee
 | :--- | :--- | :--- |
 | **Marguerite Sacs** | French artisanal handbag e-commerce SPA with interactive zoom, filters, favorites, `localStorage` cart, and Open Graph metadata. | [Live](https://mignogna.github.io/marguerite_sacs/) · [Repo](https://github.com/Mignogna/marguerite_sacs) |
 | **Mig Ristorante** | Responsive Italian restaurant website designed in Figma and built with HTML5, CSS3, and Vanilla JS (Intersection Observer & dynamic testimonials). | [Live](https://mignogna.github.io/Mig_ItalianRestaurant/) · [Repo](https://github.com/Mignogna/Mig_ItalianRestaurant) |
+| **Educador Financeiro AI** | Financial education solution powered by AI and structured prompt engineering to deliver personalized guidance and interactive learning. | [Repo](https://github.com/Mignogna/desafio-educador-financeiro-IAprompt) |
 | **investment_calculator** | Node.js, Vite, and Tailwind CSS calculator for assessing investment returns. | [Repo](https://github.com/Mignogna/investment_calculator) |
 | **ecommerceNatura** | Front-end e-commerce showcase built with focus on CSS layout and styling. | [Repo](https://github.com/Mignogna/ecommerceNatura) |
 | **Marias de Pano** | Figma prototype for a handmade cloth dolls catalog with hover-reveal cards and pagination. | [Repo / Case](https://github.com/Mignogna/) |
